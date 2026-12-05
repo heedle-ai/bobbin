@@ -24,7 +24,7 @@ bobbin builds against sibling checkouts of the other heedle-ai repos:
 
 ```bash
 mkdir -p ~/src/heedle-ai && cd ~/src/heedle-ai
-for r in weft draft shuttle bobbin; do git clone https://github.com/heedle-ai/$r.git; done
+for r in weft draft shuttle sley bobbin; do git clone https://github.com/heedle-ai/$r.git; done
 cd bobbin
 go test -race ./...
 ```
