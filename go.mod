@@ -23,6 +23,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/go-grpc-middleware/v2 v2.3.2 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.22.0 // indirect
+	github.com/heedle-ai/sley v0.0.0 // indirect
 	github.com/moby/buildkit v0.10.6 // indirect
 	github.com/moby/sys/mountinfo v0.6.2 // indirect
 	github.com/nexus-rpc/sdk-go v0.6.0 // indirect
@@ -49,5 +50,6 @@ require (
 replace (
 	github.com/heedle-ai/draft => ../draft
 	github.com/heedle-ai/shuttle => ../shuttle
+	github.com/heedle-ai/sley => ../sley
 	github.com/heedle-ai/weft => ../weft
 )
